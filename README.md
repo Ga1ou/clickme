@@ -1,3 +1,5 @@
+![clickme 首圖](docs/banner.svg)
+
 # clickme
 
 A single-page date invitation. Two buttons — **Yes** and **No** — except the No

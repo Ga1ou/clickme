@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">clickme</title>
+  <desc id="d">Banner: an invitation card with a heart and a Yes button, while the No button flies away.</desc>
+  <defs>
+    <clipPath id="card"><rect x="0" y="0" width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="860" cy="70" r="170" fill="#F6DCD2"/><circle cx="520" cy="350" r="120" fill="#F8E6B8"/>
+<g transform="rotate(-5 710 175)"><rect x="568" y="80" width="300" height="210" rx="18" fill="#1F3B3A" opacity="0.18"/><rect x="560" y="70" width="300" height="210" rx="18" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4"/><path d="M560 112 V88 Q560 70 578 70 H842 Q860 70 860 88 V112 Z" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4"/><text x="580" y="98" class="sans" font-size="16" font-weight="700" letter-spacing="2" fill="#FFFFFF">A QUESTION</text><path d="M710 150 c-14 -30 -60 -20 -60 16 c0 30 40 52 60 70 c20 -18 60 -40 60 -70 c0 -36 -46 -46 -60 -16 z" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/><rect x="652" y="244" width="116" height="26" rx="13" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="3"/><text x="710" y="263" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#1F3B3A">Yes</text></g><g transform="rotate(18 920 250)"><rect x="876" y="232" width="92" height="36" rx="18" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4"/><text x="922" y="256" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#1F3B3A">No</text></g><path d="M852 226 q-12 6 -20 16 M858 262 q-14 2 -24 8 M864 296 q-12 -2 -24 0" fill="none" stroke="#1F3B3A" stroke-width="4" stroke-linecap="round"/>
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">HTML · GOOGLE APPS SCRIPT</text>
+    <text x="62" y="166" class="serif" font-size="50" font-weight="700" fill="#1F3B3A">clickme</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">約會邀請：No 按鈕會自己躲開</text>
+    <g class="sans" font-size="15" font-weight="600"><rect x="64" y="234" width="86" height="34" rx="17" fill="#F6DCD2"/><text x="107" y="256" text-anchor="middle" fill="#1F3B3A">單頁網頁</text><rect x="162" y="234" width="101" height="34" rx="17" fill="#CFE6DC"/><text x="212" y="256" text-anchor="middle" fill="#1F3B3A">寫進試算表</text><rect x="275" y="234" width="116" height="34" rx="17" fill="#D6E8EE"/><text x="333" y="256" text-anchor="middle" fill="#1F3B3A">只有一個答案</text></g>
+  </g>
+</svg>
